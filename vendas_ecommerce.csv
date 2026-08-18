@@ -1,0 +1,640 @@
+id_pedido,data,categoria,produto,quantidade,preco_unitario,regiao,canal
+1001,2025-11-24,Eletrônicos,Fone de Ouvido,1,178.78,Sudeste,Site Próprio
+1002,2025-10-07,Eletrônicos,Power Bank,1,132.76,Sudeste,Marketplace
+1003,2025-12-24,Beleza,Perfume,1,56.01,Nordeste,Site Próprio
+1004,2025-07-06,Casa,Kit Panelas,2,82.11,Nordeste,Marketplace
+1005,2025-11-22,Casa,Cortina Blackout,1,118.0,Sudeste,App Mobile
+1006,2025-10-13,Casa,Kit Panelas,2,128.91,Sudeste,Site Próprio
+1007,2025-05-18,Eletrônicos,Carregador USB-C,1,203.49,Nordeste,Site Próprio
+1008,2025-11-26,Beleza,Shampoo,1,55.07,Sul,Site Próprio
+1009,2025-10-26,Beleza,Perfume,4,51.79,Sul,Site Próprio
+1010,2025-03-20,Moda,Tênis Casual,2,112.25,Sul,Site Próprio
+1011,2025-12-20,Casa,Kit Panelas,2,86.3,Sudeste,App Mobile
+1012,2025-05-07,Casa,Luminária LED,1,80.46,Sudeste,Site Próprio
+1013,2025-11-20,Eletrônicos,Carregador USB-C,1,81.71,Sudeste,Marketplace
+1014,2025-12-11,Eletrônicos,Fone de Ouvido,1,129.98,Centro-Oeste,Site Próprio
+1015,2025-05-02,Casa,Tapete de Sala,1,94.62,Sudeste,Site Próprio
+1016,2025-05-16,Eletrônicos,Fone de Ouvido,1,178.91,Sudeste,Site Próprio
+1017,2025-12-18,Moda,Jaqueta Corta-Vento,3,106.76,Centro-Oeste,Site Próprio
+1018,2025-05-22,Eletrônicos,Fone de Ouvido,1,120.03,Norte,Site Próprio
+1019,2025-12-28,Beleza,Secador de Cabelo,1,36.7,Centro-Oeste,App Mobile
+1020,2025-11-14,Casa,Organizador de Gavetas,4,131.0,Nordeste,App Mobile
+1021,2025-07-24,Moda,Mochila,4,147.35,Sudeste,Marketplace
+1022,2025-10-02,Moda,Camiseta Básica,4,66.46,Sudeste,App Mobile
+1023,2025-02-25,Esporte,Luva de Treino,2,71.04,Sul,App Mobile
+1024,2025-12-10,Casa,Kit Panelas,3,89.4,Norte,Marketplace
+1025,2025-03-05,Moda,Jaqueta Corta-Vento,1,87.4,Sudeste,Site Próprio
+1026,2025-08-04,Beleza,Shampoo,1,80.32,Sul,Site Próprio
+1027,2025-12-11,Moda,Tênis Casual,1,141.11,Sudeste,App Mobile
+1028,2025-02-07,Beleza,Kit Skincare,1,99.8,Nordeste,Marketplace
+1029,2025-08-19,Moda,Tênis Casual,1,144.71,Nordeste,Marketplace
+1030,2025-08-14,Eletrônicos,Mouse sem Fio,1,105.77,Centro-Oeste,Site Próprio
+1031,2025-07-16,Casa,Organizador de Gavetas,1,54.17,Sul,Marketplace
+1032,2025-11-05,Casa,Tapete de Sala,1,69.06,Sudeste,Site Próprio
+1033,2025-12-06,Eletrônicos,Fone de Ouvido,1,164.56,Sul,Site Próprio
+1034,2025-04-19,Beleza,Perfume,3,60.3,Sudeste,App Mobile
+1035,2025-02-11,Beleza,Protetor Solar,1,89.93,Norte,Site Próprio
+1036,2025-11-30,Eletrônicos,Fone de Ouvido,1,208.74,Sudeste,Site Próprio
+1037,2025-12-09,Eletrônicos,Power Bank,1,208.48,Sudeste,Marketplace
+1038,2025-07-23,Casa,Luminária LED,2,104.84,Sudeste,Marketplace
+1039,2025-12-17,Esporte,Garrafa Térmica,1,108.88,Sudeste,Marketplace
+1040,2025-02-05,Esporte,Corda de Pular,1,43.06,Sul,Marketplace
+1041,2025-05-23,Beleza,Shampoo,1,90.03,Nordeste,Site Próprio
+1042,2025-05-22,Esporte,Garrafa Térmica,1,85.4,Sudeste,Marketplace
+1043,2025-05-04,Beleza,Kit Skincare,1,68.27,Sudeste,Marketplace
+1044,2025-12-06,Esporte,Corda de Pular,1,81.75,Sul,Marketplace
+1045,2025-12-26,Beleza,Perfume,1,58.08,Nordeste,Site Próprio
+1046,2025-12-20,Casa,Organizador de Gavetas,1,68.77,Nordeste,App Mobile
+1047,2025-05-25,Eletrônicos,Carregador USB-C,1,114.66,Sudeste,Marketplace
+1048,2025-01-24,Eletrônicos,Power Bank,3,114.07,Nordeste,Marketplace
+1049,2025-09-02,Eletrônicos,Fone de Ouvido,1,129.7,Nordeste,Site Próprio
+1050,2025-04-26,Esporte,Luva de Treino,1,79.84,Centro-Oeste,App Mobile
+1051,2025-11-14,Eletrônicos,Power Bank,1,210.26,Nordeste,Marketplace
+1052,2025-05-30,Eletrônicos,Carregador USB-C,1,113.49,Centro-Oeste,Site Próprio
+1053,2025-08-28,Moda,Boné,1,155.81,Sul,Site Próprio
+1054,2025-04-03,Esporte,Luva de Treino,1,95.32,Sudeste,Site Próprio
+1055,2025-01-27,Casa,Kit Panelas,3,100.73,Sul,Marketplace
+1056,2025-11-19,Esporte,Faixa Elástica,1,101.62,Sudeste,Marketplace
+1057,2025-03-11,Eletrônicos,Mouse sem Fio,3,183.27,Sudeste,Marketplace
+1058,2025-09-05,Moda,Mochila,1,113.61,Sul,Site Próprio
+1059,2025-12-24,Casa,Cortina Blackout,3,84.77,Sudeste,Site Próprio
+1060,2025-08-16,Casa,Kit Panelas,1,134.73,Nordeste,Site Próprio
+1061,2025-12-08,Eletrônicos,Teclado Mecânico,2,201.77,Sudeste,Marketplace
+1062,2025-12-04,Casa,Luminária LED,2,134.73,Sudeste,Marketplace
+1063,2025-12-12,Beleza,Secador de Cabelo,2,62.34,Sudeste,Marketplace
+1064,2025-12-11,Moda,Jaqueta Corta-Vento,2,95.15,Sudeste,Marketplace
+1065,2025-06-04,Beleza,Protetor Solar,3,46.06,Sudeste,Marketplace
+1066,2025-10-03,Casa,Tapete de Sala,2,91.55,Nordeste,App Mobile
+1067,2025-11-27,Moda,Camiseta Básica,1,97.0,Sudeste,Marketplace
+1068,2025-04-16,Eletrônicos,Power Bank,1,101.83,Centro-Oeste,Site Próprio
+1069,2025-11-02,Eletrônicos,Mouse sem Fio,1,195.61,Sudeste,Site Próprio
+1070,2025-12-05,Eletrônicos,Carregador USB-C,2,74.14,Sudeste,Site Próprio
+1071,2025-12-31,Moda,Boné,1,161.42,Sul,Marketplace
+1072,2025-12-26,Eletrônicos,Power Bank,1,175.8,Sul,Site Próprio
+1073,2025-12-18,Beleza,Protetor Solar,1,42.57,Sul,Marketplace
+1074,2025-03-08,Esporte,Garrafa Térmica,1,91.26,Sudeste,Site Próprio
+1075,2025-12-07,Beleza,Protetor Solar,2,105.72,Sudeste,Marketplace
+1076,2025-12-03,Beleza,Shampoo,1,97.0,Sul,Site Próprio
+1077,2025-04-26,Beleza,Secador de Cabelo,2,106.17,Sul,Marketplace
+1078,2025-12-03,Moda,Camiseta Básica,2,73.48,Sudeste,Site Próprio
+1079,2025-09-06,Esporte,Luva de Treino,1,76.79,Sul,Site Próprio
+1080,2025-12-14,Esporte,Luva de Treino,1,86.26,Sudeste,App Mobile
+1081,2025-12-20,Moda,Camiseta Básica,1,101.16,Sul,Marketplace
+1082,2025-12-02,Eletrônicos,Carregador USB-C,2,208.99,Sul,Marketplace
+1083,2025-12-15,Esporte,Tapete Yoga,4,69.15,Sudeste,Marketplace
+1084,2025-11-20,Moda,Mochila,1,117.87,Sudeste,Marketplace
+1085,2025-07-08,Moda,Camiseta Básica,4,123.62,Sudeste,Marketplace
+1086,2025-10-25,Esporte,Garrafa Térmica,2,79.78,Nordeste,Site Próprio
+1087,2025-03-30,Eletrônicos,Carregador USB-C,4,173.9,Sul,Marketplace
+1088,2025-05-25,Beleza,Kit Skincare,2,91.76,Sudeste,Marketplace
+1089,2025-07-20,Casa,Cortina Blackout,1,116.05,Sul,Marketplace
+1090,2025-03-07,Esporte,Garrafa Térmica,1,96.27,Sudeste,Marketplace
+1091,2025-09-17,Esporte,Tapete Yoga,1,45.17,Nordeste,Site Próprio
+1092,2025-05-02,Beleza,Secador de Cabelo,2,56.51,Sul,Marketplace
+1093,2025-09-15,Esporte,Luva de Treino,2,123.17,Nordeste,Site Próprio
+1094,2025-11-25,Beleza,Perfume,1,75.93,Centro-Oeste,App Mobile
+1095,2025-03-24,Moda,Boné,1,151.77,Sul,App Mobile
+1096,2025-08-19,Moda,Camiseta Básica,1,98.81,Sudeste,Marketplace
+1097,2025-04-25,Eletrônicos,Mouse sem Fio,2,206.04,Nordeste,Marketplace
+1098,2025-05-27,Beleza,Shampoo,1,90.64,Sul,App Mobile
+1099,2025-04-21,Casa,Cortina Blackout,2,138.26,Sul,Marketplace
+1100,2025-11-02,Esporte,Garrafa Térmica,1,95.08,Nordeste,Site Próprio
+1101,2025-06-30,Casa,Cortina Blackout,2,87.99,Sudeste,App Mobile
+1102,2025-09-27,Esporte,Tapete Yoga,1,108.06,Sudeste,App Mobile
+1103,2025-12-17,Beleza,Kit Skincare,2,81.48,Sudeste,Marketplace
+1104,2025-05-31,Casa,Luminária LED,3,123.95,Sudeste,Site Próprio
+1105,2025-10-06,Beleza,Perfume,2,38.64,Sudeste,App Mobile
+1106,2025-08-06,Eletrônicos,Teclado Mecânico,2,158.75,Sul,Site Próprio
+1107,2025-12-05,Moda,Mochila,2,102.16,Sudeste,Marketplace
+1108,2025-07-06,Esporte,Faixa Elástica,1,122.03,Sul,Marketplace
+1109,2025-05-08,Eletrônicos,Fone de Ouvido,1,177.94,Sudeste,Marketplace
+1110,2025-05-14,Beleza,Shampoo,1,107.74,Centro-Oeste,Marketplace
+1111,2025-05-26,Eletrônicos,Mouse sem Fio,4,100.27,Sudeste,Marketplace
+1112,2025-11-30,Casa,Cortina Blackout,2,87.99,Sul,Marketplace
+1113,2025-06-04,Beleza,Shampoo,2,93.94,Sudeste,Site Próprio
+1114,2025-08-14,Beleza,Kit Skincare,1,69.44,Sudeste,App Mobile
+1115,2025-06-26,Beleza,Shampoo,1,90.77,Sudeste,Site Próprio
+1116,2025-08-19,Casa,Organizador de Gavetas,1,57.29,Sudeste,Marketplace
+1117,2025-11-16,Esporte,Garrafa Térmica,1,52.81,Sudeste,App Mobile
+1118,2025-08-31,Esporte,Luva de Treino,3,54.51,Sudeste,App Mobile
+1119,2025-12-19,Eletrônicos,Power Bank,4,140.34,Nordeste,Marketplace
+1120,2025-01-27,Esporte,Luva de Treino,2,56.32,Sul,Marketplace
+1121,2025-12-15,Casa,Luminária LED,2,102.97,Sudeste,Marketplace
+1122,2025-12-28,Casa,Cortina Blackout,1,67.9,Nordeste,Marketplace
+1123,2025-05-21,Moda,Camiseta Básica,1,115.94,Centro-Oeste,Marketplace
+1124,2025-03-16,Moda,Camiseta Básica,2,85.06,Sudeste,Marketplace
+1125,2025-09-03,Casa,Organizador de Gavetas,1,127.48,Sul,Site Próprio
+1126,2025-10-28,Casa,Organizador de Gavetas,3,52.87,Sudeste,Site Próprio
+1127,2025-06-19,Beleza,Protetor Solar,1,85.05,Norte,App Mobile
+1128,2025-12-01,Beleza,Kit Skincare,2,82.84,Sudeste,Site Próprio
+1129,2025-02-15,Esporte,Faixa Elástica,2,86.95,Norte,App Mobile
+1130,2025-04-01,Eletrônicos,Teclado Mecânico,1,185.47,Nordeste,App Mobile
+1131,2025-06-19,Casa,Tapete de Sala,2,110.24,Sudeste,Site Próprio
+1132,2025-12-12,Casa,Organizador de Gavetas,2,106.65,Sudeste,Marketplace
+1133,2025-07-25,Eletrônicos,Carregador USB-C,1,213.36,Norte,Site Próprio
+1134,2025-11-07,Moda,Boné,3,129.81,Nordeste,Marketplace
+1135,2025-05-07,Esporte,Garrafa Térmica,1,86.14,Sudeste,App Mobile
+1136,2025-10-08,Esporte,Faixa Elástica,1,90.11,Sudeste,Marketplace
+1137,2025-08-22,Esporte,Garrafa Térmica,2,88.94,Sudeste,Site Próprio
+1138,2025-01-02,Casa,Cortina Blackout,1,55.01,Nordeste,Marketplace
+1139,2025-01-02,Eletrônicos,Mouse sem Fio,2,138.67,Sul,Marketplace
+1140,2025-01-25,Casa,Luminária LED,1,86.62,Sudeste,App Mobile
+1141,2025-06-14,Casa,Kit Panelas,4,132.12,Sul,Marketplace
+1142,2025-02-07,Casa,Cortina Blackout,1,117.53,Sul,App Mobile
+1143,2025-01-08,Casa,Organizador de Gavetas,1,140.36,Norte,Marketplace
+1144,2025-11-06,Casa,Tapete de Sala,1,135.85,Nordeste,Marketplace
+1145,2025-06-13,Casa,Kit Panelas,1,78.04,Centro-Oeste,Marketplace
+1146,2025-11-25,Beleza,Kit Skincare,2,48.11,Sudeste,Marketplace
+1147,2025-07-31,Casa,Organizador de Gavetas,1,54.52,Sudeste,Marketplace
+1148,2025-11-23,Esporte,Luva de Treino,1,97.38,Sul,Marketplace
+1149,2025-02-24,Eletrônicos,Power Bank,1,93.44,Sul,Marketplace
+1150,2025-07-23,Eletrônicos,Mouse sem Fio,1,210.14,Sudeste,Marketplace
+1151,2025-12-13,Esporte,Corda de Pular,2,74.24,Nordeste,Marketplace
+1152,2025-02-07,Eletrônicos,Mouse sem Fio,2,94.21,Nordeste,Marketplace
+1153,2025-02-24,Eletrônicos,Fone de Ouvido,1,207.79,Nordeste,Site Próprio
+1154,2025-08-09,Beleza,Secador de Cabelo,1,75.94,Sudeste,Marketplace
+1155,2025-11-03,Moda,Boné,1,55.33,Nordeste,Marketplace
+1156,2025-05-05,Esporte,Tapete Yoga,1,56.24,Sudeste,Site Próprio
+1157,2025-11-17,Beleza,Secador de Cabelo,1,80.4,Sudeste,Site Próprio
+1158,2025-11-14,Beleza,Perfume,1,67.7,Centro-Oeste,Marketplace
+1159,2025-05-30,Beleza,Secador de Cabelo,1,92.3,Sudeste,Marketplace
+1160,2025-10-06,Eletrônicos,Mouse sem Fio,2,173.04,Sul,App Mobile
+1161,2025-05-08,Moda,Tênis Casual,1,123.88,Norte,Marketplace
+1162,2025-10-22,Casa,Tapete de Sala,1,83.92,Nordeste,Marketplace
+1163,2025-06-28,Moda,Mochila,1,103.18,Sul,Marketplace
+1164,2025-12-23,Beleza,Perfume,1,40.84,Nordeste,Site Próprio
+1165,2025-07-27,Casa,Organizador de Gavetas,1,109.49,Sudeste,Marketplace
+1166,2025-03-30,Moda,Jaqueta Corta-Vento,2,117.74,Sudeste,Site Próprio
+1167,2025-09-11,Esporte,Tapete Yoga,1,51.51,Nordeste,Marketplace
+1168,2025-01-22,Beleza,Secador de Cabelo,1,51.74,Nordeste,Marketplace
+1169,2025-05-02,Casa,Cortina Blackout,3,114.16,Sul,Marketplace
+1170,2025-05-30,Moda,Jaqueta Corta-Vento,3,82.87,Norte,Marketplace
+1171,2025-05-07,Beleza,Kit Skincare,2,46.24,Nordeste,Marketplace
+1172,2025-10-25,Eletrônicos,Fone de Ouvido,1,177.25,Nordeste,Marketplace
+1173,2025-10-01,Beleza,Shampoo,2,105.71,Sul,Site Próprio
+1174,2025-10-08,Esporte,Faixa Elástica,1,89.56,Sudeste,Marketplace
+1175,2025-04-14,Casa,Kit Panelas,3,63.26,Sudeste,Marketplace
+1176,2025-12-27,Eletrônicos,Fone de Ouvido,1,102.73,Sul,Marketplace
+1177,2025-01-05,Moda,Camiseta Básica,1,160.72,Sudeste,Site Próprio
+1178,2025-11-25,Casa,Luminária LED,1,98.93,Nordeste,Marketplace
+1179,2025-11-18,Casa,Tapete de Sala,1,107.14,Sudeste,App Mobile
+1180,2025-12-04,Moda,Tênis Casual,1,109.92,Nordeste,Site Próprio
+1181,2025-07-04,Moda,Tênis Casual,2,95.78,Sul,Marketplace
+1182,2025-07-23,Esporte,Corda de Pular,1,94.8,Sudeste,Marketplace
+1183,2025-03-21,Esporte,Corda de Pular,2,74.82,Centro-Oeste,Marketplace
+1184,2025-12-24,Beleza,Shampoo,1,40.17,Sul,Marketplace
+1185,2025-06-08,Casa,Luminária LED,1,49.22,Sudeste,Marketplace
+1186,2025-09-22,Moda,Tênis Casual,2,94.16,Centro-Oeste,Marketplace
+1187,2025-01-16,Moda,Boné,1,83.37,Nordeste,Marketplace
+1188,2025-10-21,Eletrônicos,Carregador USB-C,1,178.67,Centro-Oeste,Site Próprio
+1189,2025-12-02,Beleza,Shampoo,1,59.17,Nordeste,Site Próprio
+1190,2025-07-10,Eletrônicos,Power Bank,1,168.96,Sudeste,Marketplace
+1191,2025-09-10,Casa,Cortina Blackout,1,121.01,Sudeste,Marketplace
+1192,2025-06-27,Eletrônicos,Mouse sem Fio,2,72.21,Centro-Oeste,Marketplace
+1193,2025-09-29,Casa,Tapete de Sala,1,95.23,Norte,Marketplace
+1194,2025-04-29,Esporte,Luva de Treino,1,100.87,Norte,Site Próprio
+1195,2025-03-10,Beleza,Protetor Solar,1,78.62,Nordeste,Site Próprio
+1196,2025-10-27,Eletrônicos,Carregador USB-C,1,87.21,Sudeste,Site Próprio
+1197,2025-04-17,Beleza,Perfume,3,69.36,Sudeste,Marketplace
+1198,2025-07-22,Esporte,Garrafa Térmica,1,98.88,Norte,Site Próprio
+1199,2025-08-20,Esporte,Tapete Yoga,1,62.99,Nordeste,Site Próprio
+1200,2025-05-13,Eletrônicos,Fone de Ouvido,1,215.59,Nordeste,Marketplace
+1201,2025-09-12,Eletrônicos,Teclado Mecânico,1,170.38,Sudeste,Site Próprio
+1202,2025-02-01,Eletrônicos,Mouse sem Fio,1,127.15,Nordeste,Marketplace
+1203,2025-05-24,Eletrônicos,Teclado Mecânico,2,148.24,Norte,App Mobile
+1204,2025-10-22,Beleza,Perfume,4,103.33,Sudeste,Site Próprio
+1205,2025-12-24,Moda,Jaqueta Corta-Vento,2,57.05,Norte,Marketplace
+1206,2025-04-07,Beleza,Secador de Cabelo,1,58.25,Sudeste,Site Próprio
+1207,2025-09-27,Beleza,Protetor Solar,2,59.88,Nordeste,Site Próprio
+1208,2025-07-06,Eletrônicos,Mouse sem Fio,2,173.45,Sul,Site Próprio
+1209,2025-07-02,Casa,Cortina Blackout,1,126.19,Nordeste,Site Próprio
+1210,2025-01-01,Esporte,Luva de Treino,2,113.46,Sul,Site Próprio
+1211,2025-11-10,Casa,Cortina Blackout,1,57.99,Sudeste,Site Próprio
+1212,2025-06-13,Casa,Luminária LED,2,126.88,Nordeste,Site Próprio
+1213,2025-04-18,Casa,Luminária LED,2,81.65,Nordeste,Site Próprio
+1214,2025-10-23,Casa,Organizador de Gavetas,2,91.32,Sudeste,Site Próprio
+1215,2025-11-07,Beleza,Shampoo,1,39.86,Norte,Marketplace
+1216,2025-10-04,Moda,Mochila,1,86.12,Sudeste,Marketplace
+1217,2025-01-28,Moda,Camiseta Básica,1,100.18,Nordeste,Marketplace
+1218,2025-08-30,Beleza,Perfume,1,42.56,Sudeste,App Mobile
+1219,2025-08-17,Eletrônicos,Mouse sem Fio,1,135.32,Centro-Oeste,Marketplace
+1220,2025-12-23,Eletrônicos,Fone de Ouvido,2,168.21,Sudeste,Marketplace
+1221,2025-11-01,Moda,Mochila,3,152.37,Sudeste,Marketplace
+1222,2025-08-03,Eletrônicos,Teclado Mecânico,1,93.55,Sul,App Mobile
+1223,2025-02-24,Esporte,Garrafa Térmica,3,108.0,Centro-Oeste,App Mobile
+1224,2025-12-02,Beleza,Secador de Cabelo,1,79.85,Sudeste,Site Próprio
+1225,2025-12-22,Beleza,Protetor Solar,3,64.5,Nordeste,Site Próprio
+1226,2025-12-17,Eletrônicos,Carregador USB-C,4,91.35,Sul,Marketplace
+1227,2025-09-26,Esporte,Garrafa Térmica,3,56.59,Sudeste,Site Próprio
+1228,2025-01-26,Moda,Tênis Casual,2,83.59,Sul,Marketplace
+1229,2025-06-26,Casa,Kit Panelas,2,119.9,Sudeste,Marketplace
+1230,2025-10-20,Casa,Organizador de Gavetas,2,110.15,Sudeste,Marketplace
+1231,2025-12-16,Eletrônicos,Teclado Mecânico,2,203.26,Sul,Site Próprio
+1232,2025-06-06,Moda,Boné,3,150.71,Sul,Site Próprio
+1233,2025-10-15,Esporte,Tapete Yoga,2,65.74,Sul,Site Próprio
+1234,2025-05-04,Eletrônicos,Power Bank,1,130.19,Sudeste,Site Próprio
+1235,2025-06-25,Casa,Cortina Blackout,1,109.28,Norte,Marketplace
+1236,2025-11-14,Eletrônicos,Teclado Mecânico,1,200.08,Centro-Oeste,Marketplace
+1237,2025-02-15,Casa,Cortina Blackout,1,89.64,Sul,Marketplace
+1238,2025-10-01,Casa,Kit Panelas,3,139.21,Nordeste,Marketplace
+1239,2025-03-27,Eletrônicos,Fone de Ouvido,1,114.94,Nordeste,Marketplace
+1240,2025-01-25,Eletrônicos,Fone de Ouvido,1,78.95,Sul,Site Próprio
+1241,2025-12-26,Casa,Organizador de Gavetas,2,114.74,Sudeste,Marketplace
+1242,2025-05-19,Esporte,Tapete Yoga,1,100.86,Centro-Oeste,Marketplace
+1243,2025-05-01,Eletrônicos,Fone de Ouvido,3,168.72,Centro-Oeste,Marketplace
+1244,2025-06-01,Moda,Boné,2,59.41,Centro-Oeste,App Mobile
+1245,2025-12-06,Casa,Kit Panelas,1,82.32,Nordeste,App Mobile
+1246,2025-08-04,Casa,Luminária LED,2,60.72,Norte,Marketplace
+1247,2025-10-30,Beleza,Secador de Cabelo,1,84.84,Sudeste,Marketplace
+1248,2025-12-17,Casa,Tapete de Sala,1,136.36,Sudeste,Site Próprio
+1249,2025-12-06,Beleza,Shampoo,1,96.41,Norte,Site Próprio
+1250,2025-03-22,Esporte,Luva de Treino,3,113.56,Sudeste,Marketplace
+1251,2025-05-23,Eletrônicos,Power Bank,2,104.07,Sudeste,Site Próprio
+1252,2025-11-23,Moda,Jaqueta Corta-Vento,2,114.73,Sul,Site Próprio
+1253,2025-07-11,Eletrônicos,Fone de Ouvido,1,201.15,Centro-Oeste,Marketplace
+1254,2025-12-21,Casa,Kit Panelas,1,86.2,Sudeste,Marketplace
+1255,2025-11-05,Esporte,Corda de Pular,1,112.82,Sudeste,Marketplace
+1256,2025-11-29,Casa,Cortina Blackout,2,100.08,Nordeste,Marketplace
+1257,2025-10-26,Esporte,Luva de Treino,3,98.64,Sul,App Mobile
+1258,2025-05-31,Beleza,Shampoo,1,106.81,Norte,Marketplace
+1259,2025-01-21,Beleza,Perfume,1,76.08,Sul,Site Próprio
+1260,2025-12-30,Casa,Luminária LED,1,62.76,Sudeste,App Mobile
+1261,2025-12-05,Moda,Boné,1,139.31,Sudeste,Marketplace
+1262,2025-04-05,Esporte,Garrafa Térmica,1,108.05,Sul,Marketplace
+1263,2025-11-29,Eletrônicos,Fone de Ouvido,1,168.33,Centro-Oeste,Marketplace
+1264,2025-01-21,Moda,Boné,3,152.92,Sudeste,Marketplace
+1265,2025-09-22,Moda,Jaqueta Corta-Vento,1,140.7,Sudeste,App Mobile
+1266,2025-09-21,Eletrônicos,Fone de Ouvido,4,96.1,Sul,Site Próprio
+1267,2025-12-10,Casa,Tapete de Sala,1,128.22,Centro-Oeste,App Mobile
+1268,2025-08-11,Eletrônicos,Carregador USB-C,2,75.42,Sudeste,Site Próprio
+1269,2025-05-09,Esporte,Garrafa Térmica,1,90.3,Sudeste,Marketplace
+1270,2025-08-10,Moda,Camiseta Básica,1,96.07,Sudeste,Marketplace
+1271,2025-05-25,Beleza,Kit Skincare,2,64.45,Sul,Marketplace
+1272,2025-11-28,Moda,Camiseta Básica,1,113.78,Sudeste,Site Próprio
+1273,2025-10-03,Esporte,Garrafa Térmica,2,67.59,Centro-Oeste,Site Próprio
+1274,2025-11-27,Esporte,Faixa Elástica,1,55.52,Centro-Oeste,Site Próprio
+1275,2025-10-18,Eletrônicos,Power Bank,1,138.42,Sudeste,Site Próprio
+1276,2025-10-25,Beleza,Perfume,2,61.71,Sudeste,Site Próprio
+1277,2025-09-07,Esporte,Garrafa Térmica,2,56.76,Centro-Oeste,App Mobile
+1278,2025-11-20,Eletrônicos,Power Bank,2,155.36,Sudeste,Site Próprio
+1279,2025-10-04,Beleza,Shampoo,1,62.34,Nordeste,Marketplace
+1280,2025-03-16,Beleza,Perfume,2,38.91,Sudeste,Site Próprio
+1281,2025-12-09,Casa,Cortina Blackout,1,135.14,Sul,Marketplace
+1282,2025-11-29,Moda,Camiseta Básica,1,130.0,Centro-Oeste,Marketplace
+1283,2025-10-06,Esporte,Faixa Elástica,1,73.64,Sul,App Mobile
+1284,2025-05-09,Beleza,Shampoo,1,73.18,Centro-Oeste,Marketplace
+1285,2025-11-06,Eletrônicos,Power Bank,1,199.01,Sudeste,Marketplace
+1286,2025-02-28,Beleza,Kit Skincare,1,70.49,Nordeste,Marketplace
+1287,2025-03-07,Esporte,Tapete Yoga,2,55.53,Sudeste,Marketplace
+1288,2025-12-05,Moda,Camiseta Básica,2,77.39,Sul,Marketplace
+1289,2025-07-30,Esporte,Faixa Elástica,2,108.75,Sudeste,Marketplace
+1290,2025-12-18,Moda,Boné,1,118.43,Sudeste,Site Próprio
+1291,2025-09-30,Esporte,Garrafa Térmica,2,49.83,Centro-Oeste,Marketplace
+1292,2025-09-04,Beleza,Perfume,2,78.41,Nordeste,Marketplace
+1293,2025-05-12,Casa,Luminária LED,2,116.08,Sul,Site Próprio
+1294,2025-12-02,Casa,Kit Panelas,1,87.25,Sul,Marketplace
+1295,2025-10-02,Beleza,Secador de Cabelo,1,62.33,Nordeste,Marketplace
+1296,2025-10-13,Beleza,Shampoo,1,62.66,Sudeste,Site Próprio
+1297,2025-12-28,Beleza,Shampoo,2,97.56,Nordeste,Marketplace
+1298,2025-07-25,Esporte,Tapete Yoga,4,66.06,Sudeste,Marketplace
+1299,2025-09-11,Beleza,Protetor Solar,2,50.52,Nordeste,Site Próprio
+1300,2025-11-03,Esporte,Tapete Yoga,2,100.67,Nordeste,Marketplace
+1301,2025-12-27,Eletrônicos,Fone de Ouvido,2,151.14,Sul,Marketplace
+1302,2025-05-22,Casa,Cortina Blackout,1,140.45,Sudeste,Site Próprio
+1303,2025-04-23,Casa,Kit Panelas,1,87.59,Sul,Marketplace
+1304,2025-05-28,Eletrônicos,Teclado Mecânico,2,169.01,Sudeste,App Mobile
+1305,2025-05-21,Beleza,Shampoo,3,106.88,Sudeste,Site Próprio
+1306,2025-03-31,Beleza,Protetor Solar,1,86.27,Nordeste,Site Próprio
+1307,2025-10-25,Eletrônicos,Mouse sem Fio,3,124.07,Sudeste,Site Próprio
+1308,2025-11-10,Moda,Mochila,1,73.86,Sudeste,Marketplace
+1309,2025-07-25,Moda,Boné,1,73.43,Sul,Site Próprio
+1310,2025-05-19,Casa,Cortina Blackout,1,89.49,Sudeste,App Mobile
+1311,2025-09-07,Moda,Mochila,1,114.71,Sudeste,Marketplace
+1312,2025-05-12,Moda,Camiseta Básica,1,98.47,Nordeste,Marketplace
+1313,2025-11-29,Esporte,Faixa Elástica,1,124.27,Sudeste,Marketplace
+1314,2025-06-22,Beleza,Secador de Cabelo,2,77.16,Sudeste,Site Próprio
+1315,2025-12-25,Eletrônicos,Carregador USB-C,1,96.04,Sudeste,App Mobile
+1316,2025-05-20,Esporte,Luva de Treino,3,53.35,Sul,Marketplace
+1317,2025-11-22,Esporte,Luva de Treino,2,85.97,Sudeste,Site Próprio
+1318,2025-08-12,Beleza,Shampoo,2,47.76,Sudeste,Marketplace
+1319,2025-08-05,Casa,Cortina Blackout,3,121.4,Nordeste,Marketplace
+1320,2025-08-20,Moda,Jaqueta Corta-Vento,1,107.14,Sudeste,App Mobile
+1321,2025-02-22,Moda,Mochila,1,67.5,Sudeste,Site Próprio
+1322,2025-06-19,Eletrônicos,Carregador USB-C,2,80.07,Sudeste,Marketplace
+1323,2025-05-09,Beleza,Protetor Solar,2,44.78,Sudeste,Marketplace
+1324,2025-01-18,Casa,Tapete de Sala,1,118.59,Nordeste,Site Próprio
+1325,2025-06-09,Moda,Tênis Casual,1,121.95,Norte,Marketplace
+1326,2025-11-23,Moda,Tênis Casual,1,92.93,Nordeste,App Mobile
+1327,2025-08-11,Moda,Camiseta Básica,1,72.07,Sudeste,Marketplace
+1328,2025-12-18,Esporte,Corda de Pular,4,120.19,Nordeste,Site Próprio
+1329,2025-08-13,Esporte,Corda de Pular,1,87.59,Sul,Marketplace
+1330,2025-08-28,Moda,Jaqueta Corta-Vento,1,152.76,Sudeste,Site Próprio
+1331,2025-11-14,Moda,Jaqueta Corta-Vento,2,79.79,Nordeste,Marketplace
+1332,2025-09-26,Beleza,Secador de Cabelo,1,47.1,Sudeste,Site Próprio
+1333,2025-12-04,Eletrônicos,Fone de Ouvido,1,192.27,Centro-Oeste,Site Próprio
+1334,2025-01-30,Esporte,Corda de Pular,2,86.44,Centro-Oeste,Site Próprio
+1335,2025-09-23,Eletrônicos,Fone de Ouvido,1,176.42,Sudeste,Marketplace
+1336,2025-11-17,Casa,Cortina Blackout,1,119.92,Sudeste,Marketplace
+1337,2025-08-23,Beleza,Protetor Solar,1,48.01,Sudeste,Site Próprio
+1338,2025-11-04,Beleza,Perfume,1,100.98,Norte,Marketplace
+1339,2025-05-11,Moda,Boné,1,102.33,Nordeste,App Mobile
+1340,2025-12-20,Moda,Jaqueta Corta-Vento,1,109.22,Sul,Site Próprio
+1341,2025-03-21,Casa,Kit Panelas,1,83.24,Sudeste,Marketplace
+1342,2025-12-20,Esporte,Garrafa Térmica,1,92.0,Nordeste,Marketplace
+1343,2025-12-01,Esporte,Garrafa Térmica,2,95.25,Sudeste,Marketplace
+1344,2025-10-17,Casa,Kit Panelas,1,96.23,Sudeste,Marketplace
+1345,2025-08-17,Esporte,Tapete Yoga,1,84.4,Sudeste,Marketplace
+1346,2025-12-24,Casa,Organizador de Gavetas,1,94.17,Sudeste,Marketplace
+1347,2025-09-26,Casa,Organizador de Gavetas,2,54.88,Sudeste,App Mobile
+1348,2025-04-30,Casa,Kit Panelas,2,62.98,Sudeste,Marketplace
+1349,2025-11-14,Casa,Kit Panelas,2,49.32,Sudeste,Marketplace
+1350,2025-03-14,Eletrônicos,Teclado Mecânico,2,155.95,Sudeste,Site Próprio
+1351,2025-12-23,Esporte,Corda de Pular,2,46.46,Sudeste,Marketplace
+1352,2025-12-04,Moda,Camiseta Básica,3,56.06,Nordeste,Site Próprio
+1353,2025-10-15,Eletrônicos,Fone de Ouvido,1,107.62,Sudeste,Marketplace
+1354,2025-11-17,Moda,Boné,2,150.16,Sudeste,Marketplace
+1355,2025-11-17,Casa,Tapete de Sala,1,71.07,Norte,App Mobile
+1356,2025-10-05,Casa,Organizador de Gavetas,1,110.64,Nordeste,Site Próprio
+1357,2025-12-19,Esporte,Faixa Elástica,3,78.13,Nordeste,Marketplace
+1358,2025-05-21,Casa,Organizador de Gavetas,1,58.25,Nordeste,Marketplace
+1359,2025-03-25,Casa,Organizador de Gavetas,2,51.09,Sudeste,Site Próprio
+1360,2025-12-10,Casa,Organizador de Gavetas,3,54.35,Norte,App Mobile
+1361,2025-08-20,Beleza,Protetor Solar,1,99.2,Sul,App Mobile
+1362,2025-07-18,Esporte,Garrafa Térmica,1,57.95,Centro-Oeste,Marketplace
+1363,2025-08-20,Eletrônicos,Power Bank,2,88.3,Norte,Marketplace
+1364,2025-02-16,Moda,Mochila,3,128.71,Nordeste,Marketplace
+1365,2025-08-17,Moda,Tênis Casual,1,66.7,Sudeste,Marketplace
+1366,2025-09-01,Beleza,Kit Skincare,2,67.82,Sudeste,App Mobile
+1367,2025-12-08,Esporte,Tapete Yoga,3,67.07,Sudeste,Marketplace
+1368,2025-10-24,Moda,Camiseta Básica,1,64.06,Sudeste,Marketplace
+1369,2025-11-12,Beleza,Kit Skincare,1,39.28,Nordeste,Site Próprio
+1370,2025-12-20,Moda,Mochila,1,139.34,Sul,Site Próprio
+1371,2025-12-18,Moda,Mochila,1,96.77,Norte,Marketplace
+1372,2025-10-02,Moda,Boné,1,138.67,Nordeste,Marketplace
+1373,2025-04-21,Esporte,Corda de Pular,1,56.7,Sudeste,Site Próprio
+1374,2025-04-16,Eletrônicos,Teclado Mecânico,3,127.81,Sudeste,Site Próprio
+1375,2025-11-01,Eletrônicos,Mouse sem Fio,1,139.23,Sul,Marketplace
+1376,2025-10-23,Moda,Tênis Casual,1,88.66,Sudeste,Site Próprio
+1377,2025-03-02,Moda,Tênis Casual,1,71.01,Norte,Marketplace
+1378,2025-10-05,Moda,Jaqueta Corta-Vento,1,88.4,Nordeste,Site Próprio
+1379,2025-12-31,Esporte,Luva de Treino,1,51.6,Sudeste,Site Próprio
+1380,2025-06-07,Beleza,Protetor Solar,2,79.07,Sul,Marketplace
+1381,2025-11-27,Eletrônicos,Fone de Ouvido,1,103.34,Sul,Marketplace
+1382,2025-06-26,Eletrônicos,Power Bank,4,73.17,Sudeste,Site Próprio
+1383,2025-07-09,Esporte,Garrafa Térmica,1,42.07,Norte,Site Próprio
+1384,2025-01-16,Casa,Tapete de Sala,1,115.41,Sudeste,Marketplace
+1385,2025-08-06,Esporte,Faixa Elástica,1,80.17,Centro-Oeste,Marketplace
+1386,2025-08-06,Esporte,Garrafa Térmica,2,90.55,Sudeste,Marketplace
+1387,2025-12-20,Eletrônicos,Carregador USB-C,1,177.15,Centro-Oeste,Marketplace
+1388,2025-09-20,Beleza,Secador de Cabelo,1,88.83,Norte,Marketplace
+1389,2025-01-19,Esporte,Corda de Pular,1,103.07,Sudeste,Marketplace
+1390,2025-05-10,Casa,Cortina Blackout,3,74.97,Sudeste,Site Próprio
+1391,2025-10-30,Casa,Tapete de Sala,1,83.5,Nordeste,Site Próprio
+1392,2025-09-30,Casa,Tapete de Sala,1,113.62,Sudeste,Marketplace
+1393,2025-11-23,Moda,Boné,2,119.93,Sudeste,Site Próprio
+1394,2025-09-24,Moda,Tênis Casual,1,87.83,Sudeste,Site Próprio
+1395,2025-03-08,Beleza,Secador de Cabelo,1,93.83,Sudeste,Site Próprio
+1396,2025-05-13,Moda,Tênis Casual,1,101.58,Norte,Marketplace
+1397,2025-09-09,Eletrônicos,Carregador USB-C,1,149.85,Sul,Site Próprio
+1398,2025-01-02,Beleza,Kit Skincare,1,44.73,Norte,Site Próprio
+1399,2025-11-28,Casa,Organizador de Gavetas,4,101.23,Nordeste,Site Próprio
+1400,2025-02-24,Moda,Boné,2,63.17,Nordeste,Site Próprio
+1401,2025-08-19,Eletrônicos,Fone de Ouvido,1,120.86,Nordeste,Marketplace
+1402,2025-12-01,Esporte,Luva de Treino,3,120.97,Sul,Marketplace
+1403,2025-02-06,Eletrônicos,Carregador USB-C,1,142.4,Centro-Oeste,Marketplace
+1404,2025-11-29,Casa,Luminária LED,1,64.54,Sudeste,Marketplace
+1405,2025-03-29,Esporte,Garrafa Térmica,1,110.7,Sul,Marketplace
+1406,2025-10-22,Esporte,Faixa Elástica,4,69.01,Sudeste,Site Próprio
+1407,2025-10-25,Eletrônicos,Carregador USB-C,2,86.4,Sul,Marketplace
+1408,2025-09-07,Eletrônicos,Fone de Ouvido,3,73.04,Nordeste,Marketplace
+1409,2025-11-09,Eletrônicos,Power Bank,1,97.92,Norte,Marketplace
+1410,2025-10-04,Esporte,Faixa Elástica,2,80.99,Sudeste,Site Próprio
+1411,2025-03-18,Beleza,Kit Skincare,2,48.7,Sudeste,Marketplace
+1412,2025-08-11,Moda,Mochila,3,120.62,Sul,Site Próprio
+1413,2025-10-31,Esporte,Corda de Pular,2,77.2,Centro-Oeste,Site Próprio
+1414,2025-09-06,Eletrônicos,Teclado Mecânico,3,92.87,Sul,Marketplace
+1415,2025-04-10,Moda,Mochila,1,75.84,Nordeste,Site Próprio
+1416,2025-11-23,Esporte,Faixa Elástica,1,90.56,Sudeste,Marketplace
+1417,2025-04-21,Esporte,Luva de Treino,1,112.31,Nordeste,Marketplace
+1418,2025-08-02,Eletrônicos,Fone de Ouvido,2,214.74,Sul,Marketplace
+1419,2025-12-23,Eletrônicos,Teclado Mecânico,1,143.32,Nordeste,Marketplace
+1420,2025-04-22,Casa,Kit Panelas,2,76.4,Sudeste,Marketplace
+1421,2025-07-27,Casa,Kit Panelas,2,108.17,Sudeste,Marketplace
+1422,2025-12-20,Moda,Jaqueta Corta-Vento,1,57.53,Sudeste,App Mobile
+1423,2025-10-25,Casa,Organizador de Gavetas,3,78.76,Sul,Marketplace
+1424,2025-02-03,Casa,Tapete de Sala,1,56.38,Sudeste,App Mobile
+1425,2025-05-31,Beleza,Secador de Cabelo,1,103.08,Sul,Marketplace
+1426,2025-04-07,Eletrônicos,Fone de Ouvido,1,197.54,Norte,Marketplace
+1427,2025-06-25,Moda,Boné,2,118.08,Centro-Oeste,Marketplace
+1428,2025-03-17,Moda,Mochila,1,103.24,Norte,Marketplace
+1429,2025-03-31,Casa,Organizador de Gavetas,1,70.84,Sudeste,Site Próprio
+1430,2025-04-05,Casa,Cortina Blackout,2,115.88,Norte,Site Próprio
+1431,2025-06-13,Casa,Luminária LED,1,141.13,Sul,Marketplace
+1432,2025-05-29,Esporte,Faixa Elástica,2,109.16,Norte,Site Próprio
+1433,2025-09-03,Eletrônicos,Carregador USB-C,1,169.63,Sudeste,Marketplace
+1434,2025-07-21,Casa,Tapete de Sala,2,78.5,Norte,App Mobile
+1435,2025-03-17,Beleza,Perfume,1,63.8,Sudeste,Site Próprio
+1436,2025-10-15,Eletrônicos,Carregador USB-C,1,176.81,Norte,Marketplace
+1437,2025-05-20,Beleza,Shampoo,2,76.02,Nordeste,Site Próprio
+1438,2025-09-01,Eletrônicos,Mouse sem Fio,1,145.8,Centro-Oeste,Site Próprio
+1439,2025-01-25,Moda,Mochila,3,111.2,Sul,Marketplace
+1440,2025-02-18,Esporte,Faixa Elástica,3,87.67,Centro-Oeste,Marketplace
+1441,2025-12-17,Moda,Camiseta Básica,1,111.72,Sudeste,Site Próprio
+1442,2025-10-14,Esporte,Tapete Yoga,2,113.07,Nordeste,Marketplace
+1443,2025-11-02,Esporte,Corda de Pular,1,56.47,Nordeste,Site Próprio
+1444,2025-09-20,Esporte,Garrafa Térmica,3,81.4,Sudeste,Site Próprio
+1445,2025-02-19,Eletrônicos,Power Bank,3,101.58,Sudeste,Marketplace
+1446,2025-05-23,Esporte,Corda de Pular,3,71.59,Nordeste,Marketplace
+1447,2025-02-04,Eletrônicos,Power Bank,1,181.91,Nordeste,App Mobile
+1448,2025-04-05,Beleza,Protetor Solar,1,49.02,Sudeste,Site Próprio
+1449,2025-02-27,Moda,Camiseta Básica,1,104.32,Sul,Marketplace
+1450,2025-03-28,Eletrônicos,Mouse sem Fio,1,212.43,Sul,App Mobile
+1451,2025-07-24,Moda,Boné,4,126.0,Norte,Marketplace
+1452,2025-08-21,Eletrônicos,Fone de Ouvido,1,108.1,Nordeste,Site Próprio
+1453,2025-01-28,Eletrônicos,Teclado Mecânico,4,169.65,Sudeste,Marketplace
+1454,2025-11-15,Esporte,Garrafa Térmica,2,105.85,Sul,Marketplace
+1455,2025-05-31,Beleza,Kit Skincare,1,72.35,Nordeste,Marketplace
+1456,2025-01-17,Beleza,Protetor Solar,1,63.62,Sudeste,Marketplace
+1457,2025-10-13,Moda,Tênis Casual,1,107.08,Nordeste,Marketplace
+1458,2025-12-12,Beleza,Secador de Cabelo,1,85.35,Sul,App Mobile
+1459,2025-07-20,Moda,Boné,1,117.83,Nordeste,Marketplace
+1460,2025-02-01,Eletrônicos,Power Bank,2,78.5,Sudeste,Marketplace
+1461,2025-11-17,Moda,Boné,1,64.51,Sudeste,Marketplace
+1462,2025-05-07,Casa,Kit Panelas,3,104.88,Sudeste,Site Próprio
+1463,2025-01-11,Beleza,Secador de Cabelo,1,37.6,Sul,Site Próprio
+1464,2025-10-24,Eletrônicos,Power Bank,1,120.5,Nordeste,Marketplace
+1465,2025-11-16,Esporte,Luva de Treino,1,98.41,Centro-Oeste,Marketplace
+1466,2025-05-04,Casa,Kit Panelas,1,129.04,Centro-Oeste,App Mobile
+1467,2025-07-31,Moda,Mochila,1,123.77,Sul,Marketplace
+1468,2025-04-09,Eletrônicos,Carregador USB-C,1,186.77,Sul,App Mobile
+1469,2025-11-26,Eletrônicos,Teclado Mecânico,1,184.64,Centro-Oeste,Site Próprio
+1470,2025-09-26,Moda,Boné,1,149.53,Sudeste,Marketplace
+1471,2025-10-27,Beleza,Shampoo,1,103.36,Sudeste,Site Próprio
+1472,2025-05-03,Moda,Jaqueta Corta-Vento,2,95.55,Nordeste,App Mobile
+1473,2025-10-01,Casa,Tapete de Sala,3,85.29,Sudeste,App Mobile
+1474,2025-11-26,Beleza,Protetor Solar,1,55.73,Nordeste,Marketplace
+1475,2025-10-08,Moda,Boné,2,129.08,Nordeste,Site Próprio
+1476,2025-11-25,Casa,Luminária LED,2,86.46,Sudeste,Site Próprio
+1477,2025-05-14,Casa,Cortina Blackout,2,127.37,Sudeste,Marketplace
+1478,2025-07-13,Esporte,Faixa Elástica,1,43.74,Sul,Marketplace
+1479,2025-08-21,Beleza,Protetor Solar,1,52.16,Norte,Marketplace
+1480,2025-05-08,Moda,Jaqueta Corta-Vento,1,127.9,Sudeste,Site Próprio
+1481,2025-12-21,Beleza,Shampoo,2,87.36,Nordeste,Site Próprio
+1482,2025-11-03,Eletrônicos,Fone de Ouvido,2,108.53,Sudeste,Marketplace
+1483,2025-10-14,Eletrônicos,Power Bank,1,97.83,Sul,Site Próprio
+1484,2025-05-24,Moda,Boné,3,84.56,Sul,Marketplace
+1485,2025-12-03,Beleza,Protetor Solar,1,49.6,Sudeste,Marketplace
+1486,2025-09-06,Beleza,Kit Skincare,2,44.1,Sudeste,Site Próprio
+1487,2025-05-26,Casa,Organizador de Gavetas,2,119.99,Sul,Marketplace
+1488,2025-01-03,Esporte,Tapete Yoga,3,57.17,Sudeste,Marketplace
+1489,2025-11-01,Eletrônicos,Mouse sem Fio,2,211.65,Norte,Site Próprio
+1490,2025-10-08,Esporte,Luva de Treino,1,49.77,Sudeste,Marketplace
+1491,2025-01-11,Casa,Organizador de Gavetas,1,85.3,Nordeste,App Mobile
+1492,2025-06-02,Beleza,Kit Skincare,3,88.98,Centro-Oeste,Marketplace
+1493,2025-02-16,Beleza,Perfume,1,80.2,Sul,Site Próprio
+1494,2025-06-01,Esporte,Garrafa Térmica,3,88.28,Sul,Marketplace
+1495,2025-08-25,Casa,Organizador de Gavetas,1,128.92,Sudeste,Marketplace
+1496,2025-08-21,Beleza,Secador de Cabelo,1,94.16,Centro-Oeste,Marketplace
+1497,2025-02-10,Esporte,Corda de Pular,1,115.22,Sul,Site Próprio
+1498,2025-11-13,Esporte,Corda de Pular,4,100.02,Nordeste,Marketplace
+1499,2025-03-11,Eletrônicos,Carregador USB-C,1,88.12,Norte,App Mobile
+1500,2025-11-29,Casa,Organizador de Gavetas,2,89.84,Nordeste,Site Próprio
+1501,2025-08-26,Casa,Tapete de Sala,1,88.5,Centro-Oeste,Marketplace
+1502,2025-12-14,Beleza,Shampoo,1,87.43,Sul,Site Próprio
+1503,2025-11-28,Beleza,Kit Skincare,2,44.42,Nordeste,Marketplace
+1504,2025-12-01,Moda,Boné,2,140.37,Nordeste,Site Próprio
+1505,2025-09-10,Moda,Tênis Casual,1,76.62,Sudeste,App Mobile
+1506,2025-03-23,Casa,Cortina Blackout,1,51.07,Sul,Marketplace
+1507,2025-07-04,Casa,Organizador de Gavetas,1,120.31,Nordeste,Site Próprio
+1508,2025-07-29,Beleza,Secador de Cabelo,1,93.21,Sudeste,Site Próprio
+1509,2025-09-22,Eletrônicos,Fone de Ouvido,1,120.72,Nordeste,Marketplace
+1510,2025-06-01,Beleza,Kit Skincare,2,99.78,Centro-Oeste,Marketplace
+1511,2025-10-06,Esporte,Tapete Yoga,2,96.77,Centro-Oeste,Marketplace
+1512,2025-04-12,Moda,Camiseta Básica,1,57.99,Nordeste,Marketplace
+1513,2025-10-04,Moda,Tênis Casual,1,64.02,Sul,Marketplace
+1514,2025-01-31,Moda,Mochila,1,121.71,Sudeste,Marketplace
+1515,2025-11-18,Esporte,Tapete Yoga,1,61.64,Nordeste,Marketplace
+1516,2025-03-02,Esporte,Luva de Treino,1,51.27,Sudeste,Marketplace
+1517,2025-06-06,Moda,Mochila,1,85.75,Sudeste,Marketplace
+1518,2025-06-06,Moda,Tênis Casual,2,73.77,Sudeste,Marketplace
+1519,2025-12-29,Moda,Jaqueta Corta-Vento,2,123.68,Sudeste,App Mobile
+1520,2025-04-03,Eletrônicos,Mouse sem Fio,1,185.29,Nordeste,App Mobile
+1521,2025-10-01,Esporte,Corda de Pular,1,75.75,Centro-Oeste,Site Próprio
+1522,2025-08-01,Eletrônicos,Power Bank,1,117.7,Sudeste,Site Próprio
+1523,2025-03-15,Casa,Kit Panelas,1,121.76,Norte,Marketplace
+1524,2025-05-13,Beleza,Protetor Solar,1,39.74,Sul,Site Próprio
+1525,2025-09-16,Beleza,Protetor Solar,1,55.39,Sul,Site Próprio
+1526,2025-11-21,Casa,Luminária LED,4,73.84,Nordeste,Site Próprio
+1527,2025-11-03,Moda,Boné,2,161.92,Sudeste,Marketplace
+1528,2025-05-24,Beleza,Shampoo,4,79.95,Sudeste,Marketplace
+1529,2025-05-14,Beleza,Perfume,4,53.71,Sudeste,Marketplace
+1530,2025-12-23,Beleza,Kit Skincare,2,74.75,Nordeste,Site Próprio
+1531,2025-12-10,Beleza,Protetor Solar,2,61.42,Centro-Oeste,Marketplace
+1532,2025-12-23,Eletrônicos,Fone de Ouvido,3,138.63,Sul,Site Próprio
+1533,2025-05-24,Moda,Tênis Casual,2,63.72,Sudeste,Marketplace
+1534,2025-09-10,Moda,Camiseta Básica,3,84.32,Nordeste,Site Próprio
+1535,2025-11-23,Beleza,Protetor Solar,1,98.63,Sul,Marketplace
+1536,2025-04-25,Eletrônicos,Mouse sem Fio,1,204.25,Sudeste,Marketplace
+1537,2025-10-20,Eletrônicos,Carregador USB-C,1,212.85,Sudeste,Site Próprio
+1538,2025-05-09,Casa,Luminária LED,4,93.46,Centro-Oeste,Marketplace
+1539,2025-05-02,Eletrônicos,Power Bank,2,161.22,Nordeste,Marketplace
+1540,2025-08-15,Eletrônicos,Mouse sem Fio,1,159.95,Sudeste,Site Próprio
+1541,2025-01-14,Beleza,Secador de Cabelo,1,59.63,Sudeste,Marketplace
+1542,2025-04-10,Esporte,Faixa Elástica,1,95.54,Sul,Marketplace
+1543,2025-06-09,Esporte,Tapete Yoga,1,107.14,Sudeste,Site Próprio
+1544,2025-01-28,Beleza,Perfume,1,50.07,Centro-Oeste,Marketplace
+1545,2025-12-08,Beleza,Kit Skincare,1,79.18,Sul,App Mobile
+1546,2025-11-24,Casa,Organizador de Gavetas,1,92.79,Sul,Marketplace
+1547,2025-07-12,Casa,Tapete de Sala,4,65.69,Sudeste,Site Próprio
+1548,2025-04-02,Casa,Luminária LED,1,64.9,Sudeste,Marketplace
+1549,2025-12-02,Eletrônicos,Mouse sem Fio,1,206.8,Sudeste,Marketplace
+1550,2025-11-12,Esporte,Faixa Elástica,1,113.77,Sudeste,Site Próprio
+1551,2025-05-24,Casa,Cortina Blackout,3,140.96,Sudeste,Site Próprio
+1552,2025-12-06,Esporte,Garrafa Térmica,1,56.06,Centro-Oeste,Marketplace
+1553,2025-05-11,Esporte,Garrafa Térmica,1,53.28,Sul,Marketplace
+1554,2025-05-20,Beleza,Protetor Solar,1,48.93,Nordeste,Marketplace
+1555,2025-09-14,Esporte,Tapete Yoga,2,96.07,Norte,Site Próprio
+1556,2025-12-02,Eletrônicos,Teclado Mecânico,4,166.19,Norte,App Mobile
+1557,2025-10-18,Esporte,Tapete Yoga,1,90.21,Sudeste,App Mobile
+1558,2025-07-17,Casa,Tapete de Sala,1,58.43,Sul,App Mobile
+1559,2025-02-23,Esporte,Faixa Elástica,2,44.69,Sul,Site Próprio
+1560,2025-07-19,Casa,Organizador de Gavetas,1,131.56,Nordeste,Marketplace
+1561,2025-04-22,Beleza,Kit Skincare,1,107.45,Norte,Site Próprio
+1562,2025-12-12,Beleza,Kit Skincare,1,60.74,Sudeste,Site Próprio
+1563,2025-12-30,Casa,Kit Panelas,1,112.35,Sul,Site Próprio
+1564,2025-08-13,Casa,Tapete de Sala,2,126.76,Sudeste,Site Próprio
+1565,2025-05-31,Eletrônicos,Power Bank,1,178.77,Nordeste,Site Próprio
+1566,2025-11-22,Esporte,Garrafa Térmica,1,74.81,Sudeste,Site Próprio
+1567,2025-04-14,Casa,Kit Panelas,1,135.24,Sudeste,Site Próprio
+1568,2025-01-23,Beleza,Secador de Cabelo,1,43.75,Sul,Site Próprio
+1569,2025-10-05,Beleza,Kit Skincare,1,44.7,Sudeste,Site Próprio
+1570,2025-12-22,Casa,Kit Panelas,2,64.83,Nordeste,App Mobile
+1571,2025-02-04,Moda,Camiseta Básica,1,119.72,Sudeste,Marketplace
+1572,2025-10-28,Eletrônicos,Carregador USB-C,2,75.05,Sudeste,Site Próprio
+1573,2025-05-05,Esporte,Garrafa Térmica,1,47.03,Sudeste,Site Próprio
+1574,2025-01-20,Casa,Cortina Blackout,1,142.9,Centro-Oeste,Site Próprio
+1575,2025-01-21,Esporte,Luva de Treino,1,96.44,Sudeste,Marketplace
+1576,2025-05-05,Casa,Cortina Blackout,3,53.19,Norte,Marketplace
+1577,2025-04-15,Casa,Cortina Blackout,2,55.5,Sudeste,Marketplace
+1578,2025-03-21,Beleza,Protetor Solar,1,90.86,Sudeste,App Mobile
+1579,2025-10-03,Casa,Cortina Blackout,1,117.76,Sul,Marketplace
+1580,2025-11-07,Beleza,Protetor Solar,2,59.99,Sudeste,App Mobile
+1581,2025-09-14,Moda,Boné,1,97.69,Sudeste,Marketplace
+1582,2025-11-20,Eletrônicos,Carregador USB-C,1,109.63,Nordeste,Site Próprio
+1583,2025-12-06,Casa,Luminária LED,1,59.21,Nordeste,Marketplace
+1584,2025-09-30,Beleza,Secador de Cabelo,1,58.17,Centro-Oeste,Marketplace
+1585,2025-11-22,Esporte,Corda de Pular,1,110.4,Sudeste,Marketplace
+1586,2025-08-19,Esporte,Faixa Elástica,1,57.59,Sudeste,Marketplace
+1587,2025-07-29,Beleza,Secador de Cabelo,2,43.86,Sudeste,Site Próprio
+1588,2025-02-02,Moda,Camiseta Básica,1,117.25,Nordeste,Site Próprio
+1589,2025-05-17,Beleza,Kit Skincare,2,90.5,Sudeste,Marketplace
+1590,2025-06-11,Casa,Kit Panelas,1,111.85,Sudeste,Marketplace
+1591,2025-02-21,Eletrônicos,Teclado Mecânico,1,197.36,Centro-Oeste,App Mobile
+1592,2025-09-01,Esporte,Luva de Treino,1,97.46,Nordeste,App Mobile
+1593,2025-11-21,Moda,Camiseta Básica,2,158.72,Nordeste,Site Próprio
+1594,2025-08-28,Casa,Tapete de Sala,1,139.68,Sul,Site Próprio
+1595,2025-04-07,Eletrônicos,Power Bank,3,124.95,Norte,Marketplace
+1596,2025-03-06,Esporte,Tapete Yoga,1,91.63,Sudeste,App Mobile
+1597,2025-10-21,Beleza,Shampoo,2,71.64,Sudeste,App Mobile
+1598,2025-04-18,Casa,Luminária LED,2,136.62,Centro-Oeste,Marketplace
+1599,2025-08-23,Casa,Cortina Blackout,2,61.21,Sudeste,Site Próprio
+1600,2025-04-11,Eletrônicos,Mouse sem Fio,1,176.54,Nordeste,App Mobile
+1601,2025-11-29,Moda,Jaqueta Corta-Vento,1,100.85,Nordeste,Site Próprio
+1602,2025-12-10,Eletrônicos,Teclado Mecânico,2,196.54,Sudeste,Marketplace
+1603,2025-04-05,Beleza,Protetor Solar,2,64.35,Nordeste,Marketplace
+1604,2025-12-22,Casa,Luminária LED,2,101.25,Sudeste,Site Próprio
+1605,2025-03-24,Eletrônicos,Power Bank,2,108.97,Sudeste,Site Próprio
+1606,2025-11-07,Esporte,Tapete Yoga,1,59.63,Nordeste,Site Próprio
+1607,2025-12-13,Beleza,Shampoo,1,74.59,Nordeste,App Mobile
+1608,2025-04-09,Moda,Jaqueta Corta-Vento,2,124.99,Sul,Marketplace
+1609,2025-07-26,Beleza,Secador de Cabelo,1,45.19,Sul,Site Próprio
+1610,2025-07-13,Esporte,Corda de Pular,2,46.44,Norte,Marketplace
+1611,2025-11-08,Beleza,Kit Skincare,4,49.18,Nordeste,Marketplace
+1612,2025-08-08,Esporte,Faixa Elástica,3,67.64,Norte,Marketplace
+1613,2025-10-11,Beleza,Protetor Solar,1,105.28,Sul,Marketplace
+1614,2025-05-29,Moda,Boné,1,85.7,Nordeste,Marketplace
+1615,2025-06-06,Esporte,Garrafa Térmica,3,120.57,Centro-Oeste,Site Próprio
+1616,2025-08-24,Moda,Mochila,1,92.22,Centro-Oeste,Site Próprio
+1617,2025-01-04,Casa,Kit Panelas,1,69.71,Sudeste,Marketplace
+1618,2025-05-18,Eletrônicos,Teclado Mecânico,1,166.5,Sudeste,Marketplace
+1619,2025-12-16,Casa,Kit Panelas,2,120.1,Sudeste,Marketplace
+1620,2025-07-19,Casa,Luminária LED,2,139.94,Sudeste,Site Próprio
+1621,2025-12-17,Casa,Luminária LED,1,113.12,Norte,Marketplace
+1622,2025-05-29,Moda,Boné,1,62.92,Sul,Marketplace
+1623,2025-02-22,Esporte,Tapete Yoga,4,57.22,Sul,Marketplace
+1624,2025-03-09,Beleza,Protetor Solar,1,55.72,Sudeste,Site Próprio
+1625,2025-02-01,Esporte,Luva de Treino,1,96.09,Sudeste,Site Próprio
+1626,2025-08-03,Casa,Kit Panelas,1,133.93,Sudeste,Marketplace
+1627,2025-05-27,Beleza,Perfume,1,101.41,Sudeste,App Mobile
+1628,2025-06-05,Eletrônicos,Fone de Ouvido,2,168.33,Nordeste,Site Próprio
+1629,2025-07-05,Esporte,Tapete Yoga,1,92.8,Sudeste,Marketplace
+1630,2025-02-24,Casa,Cortina Blackout,1,59.55,Centro-Oeste,Marketplace
+1631,2025-10-14,Moda,Mochila,2,102.44,Centro-Oeste,Site Próprio
+1632,2025-12-22,Casa,Tapete de Sala,1,95.52,Sul,Site Próprio
+1633,2025-09-18,Beleza,Secador de Cabelo,1,92.11,Sudeste,Site Próprio
+1634,2025-06-05,Casa,Kit Panelas,1,115.99,Sudeste,Site Próprio
+1635,2025-01-21,Casa,Kit Panelas,1,137.02,Nordeste,Marketplace
+1636,2025-04-18,Esporte,Garrafa Térmica,1,42.12,Sul,Marketplace
+1637,2025-12-28,Esporte,Corda de Pular,1,102.65,Sul,Site Próprio
+1638,2025-10-26,Eletrônicos,Teclado Mecânico,1,208.17,Nordeste,Marketplace
+1639,2025-08-15,Casa,Kit Panelas,1,73.8,Nordeste,Marketplace
